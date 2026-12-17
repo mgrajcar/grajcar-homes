@@ -11,6 +11,7 @@
     "photos": "sh scripts/process-photos.sh"
   },
   "devDependencies": {
-    "vite": "^7.0.6"
+    "vite": "^7.0.6",
+    "wrangler": "^4.23.0"
   }
 }

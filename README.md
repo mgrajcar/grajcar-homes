@@ -13,6 +13,12 @@ npm run build      # outputs ./dist
 npm run preview    # serve ./dist on http://127.0.0.1:4012
 ```
 
+## Deploy to Cloudflare (Workers Static Assets)
+
+Configured via `wrangler.jsonc` (`name: "grajcar-homes"`, `assets.directory: "./dist"`):
+- **Build command:** `npm run build`
+- **Deploy command:** `npx wrangler deploy`
+
 ## Curated album photos (`public/images/work/`)
 
 | File | Dimensions | Placement |
