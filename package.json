@@ -1,0 +1,16 @@
+{
+  "name": "grajcar-homes-llc-album",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Marketing site for Grajcar Homes LLC — seeded with real project photography from Google Photos.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "photos": "sh scripts/process-photos.sh"
+  },
+  "devDependencies": {
+    "vite": "^7.0.6"
+  }
+}

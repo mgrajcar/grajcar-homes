@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Grajcar Homes — Custom Design + Build on Colorado's Front Range</title>
+    <meta
+      name="description"
+      content="Grajcar Homes LLC is a custom home Design + Build studio on Colorado's Front Range. One team from first sketch to final walkthrough."
+    />
+    <meta name="theme-color" content="#151412" />
+    <meta property="og:title" content="Grajcar Homes — Custom Design + Build" />
+    <meta property="og:description" content="Custom homes designed and built for Colorado's Front Range." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/images/work/hero.jpg" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@300;400;500;600&display=swap"
+    />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- ============ Header ============ -->
+    <header class="site-header" data-header>
+      <div class="site-header__inner">
+        <a class="wordmark" href="#top" aria-label="Grajcar Homes, home">
+          <span class="wordmark__name">Grajcar</span>
+          <span class="wordmark__sub">Homes</span>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <ul class="nav__list">
+            <li><a href="#work">Work</a></li>
+            <li><a href="#approach">Approach</a></li>
+            <li><a href="#studio">Studio</a></li>
+            <li><a class="nav__cta" href="#contact">Start a project</a></li>
+          </ul>
+        </nav>
+
+        <button class="menu-toggle" type="button" popovertarget="mobile-menu" aria-label="Open menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <nav id="mobile-menu" class="mobile-menu" popover aria-label="Mobile">
+      <button class="mobile-menu__close" type="button" popovertarget="mobile-menu" popovertargetaction="hide" aria-label="Close menu">
+        Close
+      </button>
+      <ul>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#approach">Approach</a></li>
+        <li><a href="#studio">Studio</a></li>
+        <li><a href="#contact">Start a project</a></li>
+      </ul>
+      <p class="mobile-menu__foot">Custom Design + Build<br />Colorado's Front Range</p>
+    </nav>
+
+    <main id="main">
+      <!-- ============ Hero ============ -->
+      <section class="hero" id="top" aria-label="Introduction">
+        <div class="hero__media">
+          <img
+            src="/images/work/hero.jpg"
+            alt="Golden-hour aerial view of a custom Grajcar Homes residence nestled among Front Range pines and rolling foothills"
+            width="2400"
+            height="1346"
+            fetchpriority="high"
+            decoding="async"
+          />
+        </div>
+        <div class="hero__content">
+          <p class="eyebrow eyebrow--light">Design + Build &mdash; Colorado's Front Range</p>
+          <h1 class="hero__title">
+            Homes shaped by<br />
+            <em>the land they stand on.</em>
+          </h1>
+          <a class="hero__scroll" href="#intro">
+            <span>Scroll</span>
+            <span class="hero__scroll-line" aria-hidden="true"></span>
+          </a>
+        </div>
+      </section>
+
+      <!-- ============ Intro ============ -->
+      <section class="intro section" id="intro">
+        <div class="container intro__grid">
+          <p class="eyebrow reveal">The studio</p>
+          <h2 class="intro__statement reveal">
+            One team, from the first sketch to the final walkthrough. We design and build custom homes that feel
+            quiet, considered, and made for the way light moves across the Front Range.
+          </h2>
+          <div class="intro__pillars">
+            <div class="pillar reveal">
+              <h3>Design</h3>
+              <p>Architecture and interiors developed in-house, shaped around your site, your views, and how you live.</p>
+            </div>
+            <div class="pillar reveal">
+              <h3>Build</h3>
+              <p>The same people who draw it, build it. Fewer handoffs, clearer budgets, and craftsmanship you can see.</p>
+            </div>
+            <div class="pillar reveal">
+              <h3>Place</h3>
+              <p>Homes rooted in Colorado &mdash; built for sun, snow, wind, and altitude, and designed to age beautifully.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ Selected work ============ -->
+      <section class="work section" id="work" aria-labelledby="work-title">
+        <div class="container section-head">
+          <p class="eyebrow reveal">Featured build</p>
+          <h2 id="work-title" class="section-title reveal">Recent work</h2>
+        </div>
+
+        <!-- TODO(content): confirm the residence name and exact Front Range town/county. -->
+        <article class="project">
+          <figure class="project__media">
+            <img
+              src="/images/work/front-elevation.jpg"
+              alt="Completed custom home front exterior in hand-troweled stucco and native limestone with terraced boulder landscaping"
+              width="2400"
+              height="1350"
+              loading="lazy"
+              decoding="async"
+            />
+          </figure>
+          <div class="project__meta reveal">
+            <span class="project__index">01</span>
+            <h3 class="project__title">Foothills Residence</h3>
+            <p class="project__place">Colorado's Front Range</p>
+            <p class="project__desc">
+              Hand-troweled stucco and native limestone anchored into the hillside with terraced boulder gardens and
+              steep gable rooflines.
+            </p>
+          </div>
+        </article>
+
+        <article class="project project--flip">
+          <figure class="project__media">
+            <img
+              src="/images/work/kitchen.jpg"
+              alt="Custom white kitchen with marble countertops, apron-front sink, unlacquered brass faucet, sculpted plaster range alcove, and tall casement windows"
+              width="2400"
+              height="1350"
+              loading="lazy"
+              decoding="async"
+            />
+          </figure>
+          <div class="project__meta reveal">
+            <span class="project__index">02</span>
+            <h3 class="project__title">Kitchen &amp; Millwork</h3>
+            <p class="project__place">Interiors &amp; Stone</p>
+            <p class="project__desc">
+              Inset cabinetry, veined marble counters, brass hardware, and a sculpted plaster range alcove facing a
+              bank of tall casement windows.
+            </p>
+          </div>
+        </article>
+
+        <article class="project project--wide">
+          <figure class="project__media">
+            <img
+              src="/images/work/great-room.jpg"
+              alt="Sunlit great room anchored by a floor-to-ceiling stacked limestone fireplace, hand-hewn timber mantel, and tall casement windows"
+              width="2400"
+              height="1350"
+              loading="lazy"
+              decoding="async"
+            />
+          </figure>
+          <div class="project__meta reveal">
+            <span class="project__index">03</span>
+            <h3 class="project__title">The Great Room</h3>
+            <p class="project__place">Hearth &amp; Living</p>
+            <p class="project__desc">
+              A warm gathering space organized around a floor-to-ceiling limestone hearth, rough-hewn timber mantel,
+              and winter light through the pines.
+            </p>
+          </div>
+        </article>
+      </section>
+
+      <!-- ============ Gallery ============ -->
+      <section class="gallery section" aria-labelledby="gallery-title">
+        <div class="container section-head section-head--row">
+          <div>
+            <p class="eyebrow reveal">From 3D model to finished details</p>
+            <h2 id="gallery-title" class="section-title reveal">Inside the work</h2>
+          </div>
+          <p class="section-lede reveal">Tap any image to view it full screen.</p>
+        </div>
+
+        <ul class="gallery__grid container" data-gallery>
+          <li class="gallery__item gallery__item--tall">
+            <button type="button" class="gallery__btn" aria-label="View larger: custom white oak staircase and iron balustrade">
+              <img
+                src="/images/work/staircase.jpg"
+                alt="Custom white oak staircase with curved starter tread and black iron balusters"
+                width="1800"
+                height="2400"
+                loading="lazy"
+                decoding="async"
+              />
+            </button>
+          </li>
+          <li class="gallery__item gallery__item--tall">
+            <button type="button" class="gallery__btn" aria-label="View larger: primary bathroom with marble shower and freestanding tub">
+              <img
+                src="/images/work/primary-bath.jpg"
+                alt="Primary bathroom with dual inset vanity, marble walk-in shower, freestanding soaking tub, and chandelier"
+                width="1800"
+                height="2400"
+                loading="lazy"
+                decoding="async"
+              />
+            </button>
+          </li>
+          <li class="gallery__item gallery__item--tall">
+            <button type="button" class="gallery__btn" aria-label="View larger: poured concrete foundation walls at Front Range sunrise">
+              <img
+                src="/images/work/foundation-sunrise.jpg"
+                alt="Poured concrete basement foundation walls and egress window well at sunrise"
+                width="1800"
+                height="2400"
+                loading="lazy"
+                decoding="async"
+              />
+            </button>
+          </li>
+          <li class="gallery__item gallery__item--wide">
+            <button type="button" class="gallery__btn" aria-label="View larger: vaulted upper-level timber roof trusses">
+              <img
+                src="/images/work/vaulted-trusses.jpg"
+                alt="Interior view through exposed timber roof trusses framed against snow-dusted pines"
+                width="2400"
+                height="1800"
+                loading="lazy"
+                decoding="async"
+              />
+            </button>
+          </li>
+          <li class="gallery__item">
+            <button type="button" class="gallery__btn" aria-label="View larger: two-story winter framing and boulder retaining wall">
+              <img
+                src="/images/work/snow-framing.jpg"
+                alt="Two-story framed home with porch framing and native boulder retaining wall in fresh snow"
+                width="2400"
+                height="1800"
+                loading="lazy"
+                decoding="async"
+              />
+            </button>
+          </li>
+          <li class="gallery__item">
+            <button type="button" class="gallery__btn" aria-label="View larger: crane hoisting roof trusses">
+              <img
+                src="/images/work/crane-trusses.jpg"
+                alt="Crane hoisting custom roof trusses onto the framed main level under a clear Colorado sky"
+                width="2400"
+                height="1800"
+                loading="lazy"
+                decoding="async"
+              />
+            </button>
+          </li>
+          <li class="gallery__item">
+            <button type="button" class="gallery__btn" aria-label="View larger: concrete foundation and structural pier forms">
+              <img
+                src="/images/work/foundation-pour.jpg"
+                alt="Concrete foundation and pier forms laid out on the excavated lot with concrete pump truck"
+                width="2400"
+                height="1800"
+                loading="lazy"
+                decoding="async"
+              />
+            </button>
+          </li>
+          <li class="gallery__item">
+            <button type="button" class="gallery__btn" aria-label="View larger: 3D architectural and foundation model">
+              <img
+                src="/images/work/cad-massing.jpg"
+                alt="In-house 3D architectural model showing exterior massing and structural foundation footprint"
+                width="1600"
+                height="801"
+                loading="lazy"
+                decoding="async"
+              />
+            </button>
+          </li>
+        </ul>
+      </section>
+
+      <!-- ============ Approach ============ -->
+      <section class="approach section section--dark" id="approach" aria-labelledby="approach-title">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow eyebrow--light reveal">Our approach</p>
+            <h2 id="approach-title" class="section-title reveal">Design + Build,<br /><em>under one roof.</em></h2>
+          </div>
+
+          <ol class="steps">
+            <li class="step reveal">
+              <span class="step__num">01</span>
+              <h3>Discover</h3>
+              <p>We walk the land with you, listen closely, and align early on goals, site, schedule, and budget.</p>
+            </li>
+            <li class="step reveal">
+              <span class="step__num">02</span>
+              <h3>Design</h3>
+              <p>Concepts become plans, materials, and finishes &mdash; priced as we go, so there are no surprises later.</p>
+            </li>
+            <li class="step reveal">
+              <span class="step__num">03</span>
+              <h3>Build</h3>
+              <p>Our crew and trusted trades bring the design to life, with clear communication at every milestone.</p>
+            </li>
+            <li class="step reveal">
+              <span class="step__num">04</span>
+              <h3>Live</h3>
+              <p>We hand over the keys, then stand behind the work long after move-in day.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ============ Image band ============ -->
+      <section class="band" aria-label="Craft">
+        <div class="band__media">
+          <img
+            src="/images/work/wall-framing.jpg"
+            alt="Wood-framed exterior wall with diagonal bracing and framer standing on the top plate against a clear Colorado sky"
+            width="2400"
+            height="1800"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <blockquote class="band__quote reveal">
+          <p>&ldquo;Every home starts with the land. Our job is to listen to it &mdash; and to you.&rdquo;</p>
+        </blockquote>
+      </section>
+
+      <!-- ============ Studio / service area ============ -->
+      <section class="studio section" id="studio" aria-labelledby="studio-title">
+        <div class="container studio__grid">
+          <div>
+            <p class="eyebrow reveal">Where we build</p>
+            <h2 id="studio-title" class="section-title reveal">Rooted on the<br /><em>Front Range.</em></h2>
+            <p class="section-lede reveal">
+              From the plains to the foothills, we build where the mountains meet the sky. If your lot is along the
+              Front Range, we'd love to see it.
+            </p>
+          </div>
+          <ul class="places reveal" aria-label="Service area">
+            <li>Boulder</li>
+            <li>Denver</li>
+            <li>Golden</li>
+            <li>Evergreen</li>
+            <li>Longmont</li>
+            <li>Fort Collins</li>
+            <li>Castle Rock</li>
+            <li>Colorado Springs</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ============ Contact ============ -->
+      <section class="contact section section--dark" id="contact" aria-labelledby="contact-title">
+        <div class="container contact__grid">
+          <div class="contact__intro">
+            <p class="eyebrow eyebrow--light reveal">Start a project</p>
+            <h2 id="contact-title" class="section-title reveal">Let's build<br /><em>something lasting.</em></h2>
+            <p class="section-lede reveal">
+              Tell us a little about your land and what you're dreaming of. We'll be in touch within two business days.
+            </p>
+            <p class="contact__email reveal"><a href="mailto:info@grajcarhomes.com">info@grajcarhomes.com</a></p>
+          </div>
+
+          <!--
+            No backend yet: on submit, main.js composes a pre-filled email (mailto:).
+            To post to a form service instead, set data-endpoint="https://..." (HTTPS only) and add
+            that origin to connect-src in vite.config.js + public/_headers.
+            TODO(security): when a backend is added, enforce server-side validation, rate limiting and spam protection.
+          -->
+          <form class="form" data-contact-form data-endpoint="" data-email="info@grajcarhomes.com" novalidate>
+            <div class="form__row">
+              <div class="field">
+                <label for="name">Name <span aria-hidden="true">*</span></label>
+                <input id="name" name="name" type="text" autocomplete="name" required maxlength="100" aria-describedby="name-err" />
+                <p class="field__error" id="name-err">Please enter your name.</p>
+              </div>
+              <div class="field">
+                <label for="email">Email <span aria-hidden="true">*</span></label>
+                <input id="email" name="email" type="email" autocomplete="email" required maxlength="200" aria-describedby="email-err" />
+                <p class="field__error" id="email-err">Please enter a valid email address.</p>
+              </div>
+            </div>
+            <div class="form__row">
+              <div class="field">
+                <label for="phone">Phone</label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="30" />
+              </div>
+              <div class="field">
+                <label for="location">Lot location</label>
+                <input id="location" name="location" type="text" autocomplete="address-level2" maxlength="120" placeholder="e.g. Boulder County" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="message">About your project <span aria-hidden="true">*</span></label>
+              <textarea id="message" name="message" rows="4" required maxlength="2000" aria-describedby="message-err"></textarea>
+              <p class="field__error" id="message-err">A sentence or two is plenty.</p>
+            </div>
+            <!-- Honeypot: hidden from people, often filled by bots. -->
+            <div class="hp" aria-hidden="true">
+              <label for="company">Company</label>
+              <input id="company" name="company" type="text" tabindex="-1" autocomplete="off" />
+            </div>
+            <button class="button" type="submit">Send inquiry</button>
+            <p class="form__status" role="status" aria-live="polite" data-form-status></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ Footer ============ -->
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <a class="wordmark wordmark--footer" href="#top" aria-label="Back to top">
+          <span class="wordmark__name">Grajcar</span>
+          <span class="wordmark__sub">Homes</span>
+        </a>
+        <p>Custom Design + Build &middot; Colorado's Front Range</p>
+        <p class="site-footer__legal">&copy; <span data-year>2026</span> Grajcar Homes LLC</p>
+      </div>
+    </footer>
+
+    <!-- ============ Lightbox ============ -->
+    <dialog class="lightbox" closedby="any" aria-label="Image viewer" data-lightbox>
+      <img class="lightbox__img" alt="" data-lightbox-img />
+      <p class="lightbox__caption" data-lightbox-caption></p>
+      <button class="lightbox__btn lightbox__close" type="button" aria-label="Close" data-lightbox-close>&times;</button>
+      <button class="lightbox__btn lightbox__prev" type="button" aria-label="Previous image" data-lightbox-prev>&larr;</button>
+      <button class="lightbox__btn lightbox__next" type="button" aria-label="Next image" data-lightbox-next>&rarr;</button>
+    </dialog>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
